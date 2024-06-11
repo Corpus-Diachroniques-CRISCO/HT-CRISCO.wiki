@@ -1,0 +1,1 @@
+ This wiki describes phases 1-4 of the HT_CRISCO [workflow](https://github.com/Corpus-Diachroniques-CRISCO/HT-CRISCO/blob/main/README.md)
